@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #172333;
+  --color-cream: #f8ede5;
+  --color-peach: #e8cfc0;
+  --color-dusty: #d9b8a5;
+  --color-charcoal: #1d2227;
+  --font-sans: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+}
+
+.card {
+  @apply rounded-2xl bg-white p-5 shadow-sm ring-1 ring-[#e8cfc0];
+}
+
+.input {
+  @apply w-full rounded-xl border border-[#d9b8a5] bg-white px-3 py-2 text-sm outline-none focus:border-[#172333] focus:ring-2 focus:ring-[#e8cfc0];
+}
+
+.btn-primary {
+  @apply rounded-xl bg-[#172333] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#24344d];
+}
+
+.btn-soft {
+  @apply rounded-xl bg-[#e8cfc0] px-3 py-2 text-sm font-semibold text-[#172333] transition hover:bg-[#d9b8a5];
+}
+
+.label {
+  @apply mb-1 block text-xs font-bold tracking-wide text-[#172333] uppercase;
+}
